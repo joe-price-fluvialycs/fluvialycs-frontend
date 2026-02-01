@@ -1,0 +1,1 @@
+export const themeScript = `(function(){try{var t=localStorage.getItem("fluvialycs-theme");var d=t?JSON.parse(t):"system";if(d==="dark"||(d==="system"&&window.matchMedia("(prefers-color-scheme: dark)").matches)){document.documentElement.classList.add("dark")}}catch(e){}})()`;

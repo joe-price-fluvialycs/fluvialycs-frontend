@@ -1,0 +1,29 @@
+{
+  "projectName": "fluvialycs-frontend",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "pnpm",
+  "tailwind": true,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "postgresql"
+    }
+  },
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "nitro",
+    "start",
+    "tanstack-query",
+    "storybook",
+    "shadcn",
+    "drizzle",
+    "form",
+    "table",
+    "clerk",
+    "t3env",
+    "sentry"
+  ]
+}
